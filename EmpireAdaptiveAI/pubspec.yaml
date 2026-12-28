@@ -1,0 +1,64 @@
+name: empire_adaptive_ai
+description: "EmpireAdaptiveAI - on-device adaptive content generation assistant."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  provider: ^6.1.2
+
+  # Local storage
+  shared_preferences: ^2.2.3
+  sqflite: ^2.3.3+1
+  path_provider: ^2.1.3
+  path: ^1.9.0
+
+  # Permissions (runtime permission prompts - explicit, user-facing)
+  permission_handler: ^13.1.1
+
+  # Multi-folder selection (Storage Access Framework / iOS document picker)
+  # Lets the user explicitly pick one or more folders to auto-import from.
+  file_picker: ^13.6.3
+
+
+
+  # File watching for the designated auto-import folders
+  watcher: ^1.1.0
+
+  # UUID for local record ids
+  uuid: ^4.4.0
+  visibility_detector: ^0.4.0+2
+  flutter_secure_storage: ^11.2.0
+  supabase_flutter: ^2.9.1
+  url_launcher: ^6.3.1
+
+  # Zip export of datasets and .docx text extraction
+  archive: ^4.0.0
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+  # --- Added for share-sheet import + reminders (new deps only; nothing
+  #     above this line was touched) ---
+  # Receives text shared in from other apps via the OS share sheet
+  # (Android ACTION_SEND intent-filter / iOS Share Extension).
+  receive_sharing_intent: ^1.8.1
+  # Local, on-device scheduled reminder notifications (no server, no push).
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.9.4
+  flutter_timezone: ^5.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
